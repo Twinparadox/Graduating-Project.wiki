@@ -7,4 +7,5 @@
 
 
 ## Reference
+### 영상
 [파이썬 기반의 시스템 트레이딩](https://www.youtube.com/watch?v=ED04jGkp4Sg, "파이썬 기반의 시스템 트레이딩")
