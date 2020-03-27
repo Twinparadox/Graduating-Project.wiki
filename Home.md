@@ -6,6 +6,14 @@
 ## 진행 방향 : 지도 학습 + 강화 학습
 
 
+## Tech Stack
+### ML, DL
+
+### Frontend
+
+### Backend
+
+
 ## Reference
 ### 영상
 [파이썬 기반의 시스템 트레이딩](https://www.youtube.com/watch?v=ED04jGkp4Sg, "파이썬 기반의 시스템 트레이딩")  
