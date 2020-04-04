@@ -21,3 +21,5 @@
 [포트폴리오 리밸런싱](https://medium.com/sfu-cspmp/predicting-stable-portfolios-using-machine-learning-f2e27d6dbbec, "포트폴리오 리밸런싱")  
 [QRAFT 블로그](https://www.qraftec.com/blog?fbclid=IwAR251FCIdHRAZMcbXknb-_6Z54dYTI_WKzLAOH-z20UTH-_JBWuEBBa9ow8, "QRAFT")  
 [강화 학습에 기반한 자동 주식 거래 시스템 논문](http://www.ndsl.kr/ndsl/commons/util/ndslOriginalView.do?dbt=JAKO&cn=JAKO200211921494071&oCn=JAKO200211921494071&pageCode=PG11&journal=NJOU00291531, "강화 학습에 기반한 자동 주식 거래 시스템")  
+[초단타매매 전략 소개 및 트렌드](https://www.youtube.com/watch?v=_3nWYUtameM, "Naver D2")  
+[금융과 딥러닝](https://www.youtube.com/watch?v=dB8cpsnZ5FA, "Naver D2")
