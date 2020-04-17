@@ -27,4 +27,4 @@
 [초단타매매 전략 소개 및 트렌드](https://www.youtube.com/watch?v=_3nWYUtameM, "Naver D2")  
 [금융과 딥러닝](https://www.youtube.com/watch?v=dB8cpsnZ5FA, "Naver D2")  
 ### git 예제
-[강화학습 기반 주식 거래](https://github.com/talaikis/stock_market_reinforcement_learning, "강화학습 기반 주식 거래")
+[강화학습 기반 주식 거래](https://github.com/xenu256/stock_market_reinforcement_learning)
