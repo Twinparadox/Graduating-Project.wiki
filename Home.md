@@ -26,10 +26,11 @@
 [강화 학습에 기반한 자동 주식 거래 시스템 논문](http://www.ndsl.kr/ndsl/commons/util/ndslOriginalView.do?dbt=JAKO&cn=JAKO200211921494071&oCn=JAKO200211921494071&pageCode=PG11&journal=NJOU00291531, "강화 학습에 기반한 자동 주식 거래 시스템")  
 [초단타매매 전략 소개 및 트렌드](https://www.youtube.com/watch?v=_3nWYUtameM, "Naver D2")  
 [금융과 딥러닝](https://www.youtube.com/watch?v=dB8cpsnZ5FA, "Naver D2")  
-### git 예제
+### git
 [강화학습 기반 주식 거래](https://github.com/xenu256/stock_market_reinforcement_learning)  
 [한 종목에 대해서 강화학습 주식 거래](https://github.com/pskrunner14/trading-bot)  
 [Q-trader](https://github.com/edwardhdlu/q-trader)  
 [Q-trader 글](https://www.mlq.ai/deep-reinforcement-learning-for-trading/)
+[awesome-deep-trading](https://github.com/cbailes/awesome-deep-trading)  
 ### 논문
 [R-Trader: 강화 학습에 기반한 자동 주식 거래 시스템](http://www.ndsl.kr/ndsl/search/detail/article/articleSearchResultDetail.do?cn=JAKO200211921494071)
