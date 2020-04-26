@@ -32,5 +32,7 @@
 [Q-trader](https://github.com/edwardhdlu/q-trader)  
 [Q-trader 글](https://www.mlq.ai/deep-reinforcement-learning-for-trading/)  
 [awesome-deep-trading](https://github.com/cbailes/awesome-deep-trading)
+
+[Prediction & Agent](https://github.com/huseinzol05/Stock-Prediction-Models#agents)
 ### 논문
 [R-Trader: 강화 학습에 기반한 자동 주식 거래 시스템](http://www.ndsl.kr/ndsl/search/detail/article/articleSearchResultDetail.do?cn=JAKO200211921494071)
