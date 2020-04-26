@@ -36,3 +36,7 @@
 [Prediction & Agent](https://github.com/huseinzol05/Stock-Prediction-Models#agents)
 ### 논문
 [R-Trader: 강화 학습에 기반한 자동 주식 거래 시스템](http://www.ndsl.kr/ndsl/search/detail/article/articleSearchResultDetail.do?cn=JAKO200211921494071)
+
+
+### 참고 자료
+[주식 트레이딩](https://keraskorea.github.io/posts/2018-10-25-Keras%EB%A5%BC%20%ED%99%9C%EC%9A%A9%ED%95%9C%20%EC%A3%BC%EC%8B%9D%20%EA%B0%80%EA%B2%A9%20%EC%98%88%EC%B8%A1/)
