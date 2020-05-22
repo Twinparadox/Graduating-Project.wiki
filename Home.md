@@ -17,6 +17,7 @@
 ## Reference
 ### 블로그
 [증권사별 API 비교](http://blog.quantylab.com/htsapi.html, "증권사 API")
+[손실함수 정리](http://doc.mindscale.kr/km/data_mining/dm02.html)
 
 ### 영상
 [파이썬 기반의 시스템 트레이딩](https://www.youtube.com/watch?v=ED04jGkp4Sg, "파이썬 기반의 시스템 트레이딩")  
