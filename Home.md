@@ -16,7 +16,7 @@
 
 ## Reference
 ### 블로그
-[증권사별 API 비교](http://blog.quantylab.com/htsapi.html, "증권사 API")
+[증권사별 API 비교](http://blog.quantylab.com/htsapi.html, "증권사 API")  
 [손실함수 정리](http://doc.mindscale.kr/km/data_mining/dm02.html)
 
 ### 영상
