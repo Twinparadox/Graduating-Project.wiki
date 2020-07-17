@@ -17,7 +17,7 @@
 ## Reference
 ### 블로그
 [증권사별 API 비교](http://blog.quantylab.com/htsapi.html, "증권사 API")  
-[손실함수 정리](http://doc.mindscale.kr/km/data_mining/dm02.html)
+[손실함수 정리](http://doc.mindscale.kr/km/data_mining/dm02.html)  
 [A2C 개념](https://greentec.github.io/reinforcement-learning-fourth/)  
 ### 영상
 [파이썬 기반의 시스템 트레이딩](https://www.youtube.com/watch?v=ED04jGkp4Sg, "파이썬 기반의 시스템 트레이딩")  
@@ -37,7 +37,7 @@
 [Prediction & Agent](https://github.com/huseinzol05/Stock-Prediction-Models#agents)  
 [DDQN, DQN 차이 설명](https://parkgeonyeong.github.io/Double-DQN%EC%9D%98-%EC%9D%B4%EB%A1%A0%EC%A0%81-%EC%9B%90%EB%A6%AC/)
 ### 논문
-[R-Trader: 강화 학습에 기반한 자동 주식 거래 시스템](http://www.ndsl.kr/ndsl/search/detail/article/articleSearchResultDetail.do?cn=JAKO200211921494071)
+[R-Trader: 강화 학습에 기반한 자동 주식 거래 시스템](http://www.ndsl.kr/ndsl/search/detail/article/articleSearchResultDetail.do?cn=JAKO200211921494071)  
 [A2C : 강화학습](https://papers.nips.cc/paper/1713-policy-gradient-methods-for-reinforcement-learning-with-function-approximation.pdf)  
 [A2C - Experience replay](https://arxiv.org/abs/1611.01224)  
 
