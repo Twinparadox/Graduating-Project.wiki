@@ -34,10 +34,10 @@
 [Q-trader 글](https://www.mlq.ai/deep-reinforcement-learning-for-trading/)  
 [awesome-deep-trading](https://github.com/cbailes/awesome-deep-trading)  
 
-[강화학습 예제 코드](https://github.com/rlcode/reinforcement-learning-kr)
-
 [Prediction & Agent](https://github.com/huseinzol05/Stock-Prediction-Models#agents)  
-[DDQN, DQN 차이 설명](https://parkgeonyeong.github.io/Double-DQN%EC%9D%98-%EC%9D%B4%EB%A1%A0%EC%A0%81-%EC%9B%90%EB%A6%AC/)
+[DDQN, DQN 차이 설명](https://parkgeonyeong.github.io/Double-DQN%EC%9D%98-%EC%9D%B4%EB%A1%A0%EC%A0%81-%EC%9B%90%EB%A6%AC/)  
+
+[강화학습 예제 코드](https://github.com/rlcode/reinforcement-learning-kr)
 ### 논문
 [R-Trader: 강화 학습에 기반한 자동 주식 거래 시스템](http://www.ndsl.kr/ndsl/search/detail/article/articleSearchResultDetail.do?cn=JAKO200211921494071)  
 [A2C : 강화학습](https://papers.nips.cc/paper/1713-policy-gradient-methods-for-reinforcement-learning-with-function-approximation.pdf)  
